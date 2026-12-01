@@ -1,0 +1,5 @@
+cluster,namespace,microservice,targetReplicas,hpaMinReplicas,hpaMaxReplicas
+aks-east-01,production,payment-service,20,20,20
+aks-west-02,production,order-service,15,15,15
+aks-sc-01,production,checkout-service,12,12,12
+onprem-al-01,production,inventory-service,18,18,18

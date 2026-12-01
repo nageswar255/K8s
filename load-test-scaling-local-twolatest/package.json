@@ -1,0 +1,8 @@
+{
+  "name": "load-test-scaling-local-demo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Local demo dashboard and mock API for load-test replica scaling",
+  "scripts": {"start": "node server.js", "dev": "node server.js"},
+  "engines": {"node": ">=18"}
+}
